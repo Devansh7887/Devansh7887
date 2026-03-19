@@ -5,18 +5,18 @@ Focused on creating products that are not just functional, but actually useful.
 
 ---
 
-## 🧠 About Me
+##  About Me
 
-- 🎓 B.Tech AI & Machine Learning student  
-- 💻 Full Stack Developer (MERN + Django)  
-- 🏆 SIH 2025 National Winner  
-- ⚙️ Strong focus on backend logic, APIs, and system design  
+-  B.Tech AI & Machine Learning student  
+- Full Stack Developer (MERN + Django)  
+- SIH 2025 National Winner  
+- Strong focus on backend logic, APIs, and system design  
 
 I enjoy working on projects where **technology meets real-life problems**, especially in AI + Web integration.
 
 ---
 
-## 🚧 What I'm Working On
+## What I'm Working On
 
 - Building scalable backend systems and APIs  
 - Improving problem-solving with DSA (Java)  
@@ -24,7 +24,7 @@ I enjoy working on projects where **technology meets real-life problems**, espec
 
 ---
 
-## 💬 Ask Me About
+##  Ask Me About
 
 - MERN Stack Development  
 - REST API Design  
@@ -32,9 +32,9 @@ I enjoy working on projects where **technology meets real-life problems**, espec
 
 ---
 
-## 🏆 Highlight
+##  Highlight
 
-🥇 Smart India Hackathon 2025 Winner  
+Smart India Hackathon 2025 Winner  
 → Built *IRIS 2.0*, an AI-powered assistive ecosystem for visually impaired users  
 
 ---
@@ -65,14 +65,14 @@ Git | GitHub | REST APIs
 
 ---
 
-## 📫 Reach Me
+##  Reach Me
 
-📧 devanshagrawal01813@gmail.com  
-🔗 https://www.linkedin.com/in/devansh-agrawal-4338122b9/  
+ E-mail devanshagrawal01813@gmail.com  
+ LinkedIn https://www.linkedin.com/in/devansh-agrawal-4338122b9/  
 
 ---
 
-## ⚡ A Bit About Me
+##  A Bit About Me
 
 I like building things that people can actually use.  
 Whether it's an AI system for accessibility or a full-stack platform —  
@@ -80,4 +80,4 @@ I focus on **clarity in logic, clean backend, and practical impact**.
 
 ---
 
-⭐ *Always learning. Always building.*
+ *Always learning. Always building.*
