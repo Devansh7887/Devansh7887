@@ -8,7 +8,7 @@ Focused on creating products that are not just functional, but actually useful.
 ##  About Me
 
 -  B.Tech AI & Machine Learning student  
-- Full Stack Developer (MERN + Django)  
+- Full Stack Developer (MERN)  
 - SIH 2025 National Winner  
 - Strong focus on backend logic, APIs, and system design  
 
